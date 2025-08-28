@@ -1,0 +1,449 @@
+.cp-performance-motor-v3 {
+  min-height: -webkit-calc(100lvh + 2000px);
+  min-height: calc(100lvh + 2000px);
+  overflow: hidden;
+  background: #000000;
+  color: #fff;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.cp-performance-motor-v3 .is-mo {
+  display: none;
+}
+
+.cp-performance-motor-v3 .is-pc {
+  display: block;
+}
+
+.cp-performance-motor-v3__inner {
+  min-height: 100lvh;
+  position: relative;
+  max-width: 1920px;
+  max-width: 192rem;
+  margin: 0 auto;
+  padding: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.cp-performance-motor-v3__img {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  -webkit-transform: translate(0, -50%);
+  -ms-transform: translate(0, -50%);
+  transform: translate(0, -50%);
+}
+
+.cp-performance-motor-v3__img-wrap {
+  height: 100lvh;
+  max-height: 150vw;
+  position: relative;
+}
+
+.cp-performance-motor-v3__img--0 {
+  z-index: 1;
+}
+
+.cp-performance-motor-v3__img img {
+  width: 100%;
+}
+
+.cp-performance-motor-v3__headline {
+  position: absolute;
+  top: 100px;
+  top: 10rem;
+  left: -webkit-calc(50% - 820px);
+  left: calc(50% - 820px);
+  left: calc(50% - 820px);
+  max-width: 1640px;
+  max-width: 164rem;
+  z-index: 2;
+  padding: 0;
+}
+
+.cp-performance-motor-v3__headline .cm-section-title__subtitle {
+  margin-bottom: 20px;
+  margin-bottom: 2rem;
+}
+
+.cp-performance-motor-v3__headline .cm-section-title__title {
+  margin-top: 0;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 1.30;
+  letter-spacing: -0.01em;
+}
+
+.cp-performance-motor-v3__sub-wrap-grop {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+}
+
+.cp-performance-motor-v3__sub-wrap {
+  margin-right: 68px;
+}
+
+.cp-performance-motor-v3__sub-wrap .sub-num {
+  color: #fff;
+}
+
+.cp-performance-motor-v3__sub {
+  font-size: 16px;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  color: #7C7C7C;
+  pointer-events: auto;
+}
+
+.cp-performance-motor-v3__sub-wrap {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.cp-performance-motor-v3__text {
+  font-size: 24px;
+  font-size: 2.4rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  pointer-events: auto;
+}
+
+.cp-performance-motor-v3__text span {
+  font-family: "genesis-head-office-light", sans-serif;
+  font-weight: 300;
+  margin-right: 4px;
+  margin-right: 0.4rem;
+  font-size: 80px;
+  font-size: 8rem;
+  line-height: 1.26;
+  letter-spacing: -0.04em;
+}
+
+.cp-performance-motor-v3__text-wrap {
+  position: absolute;
+  top: 50%;
+  left: 46.33%;
+  z-index: 10;
+  width: 0;
+  -webkit-transform: translate(0, 50%);
+  -ms-transform: translate(0, 50%);
+  transform: translate(0, 50%);
+  font-weight: 400;
+  opacity: 0;
+}
+
+.cp-performance-motor-v3__text-inr {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  gap: 16.85%;
+  margin-top: 30px;
+  margin-top: 3rem;
+}
+
+.cp-performance-motor-v3__tab {
+  pointer-events: none;
+}
+
+.cp-performance-motor-v3__tab--pc {
+  pointer-events: none;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__box-wrap {
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%) translate(75%, -4px);
+  -ms-transform: translate(-50%, -50%) translate(75%, -4px);
+  transform: translate(-50%, -50%) translate(75%, -4px);
+  width: auto;
+  max-width: none;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__panel {
+  width: 534px;
+  width: 53.4rem;
+  padding: 60px 0 0 0;
+  padding: 6rem 0 0 0;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__panel-text {
+  padding: 0 0 80px 0;
+  padding: 0 0 8rem 0;
+  pointer-events: auto;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__list {
+  width: 534px;
+  width: 53.4rem;
+  padding: 0;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__list:after {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__btn-wrap:after {
+  border-bottom: 1px solid #fff;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__btn {
+  pointer-events: auto;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__btn[aria-selected="true"] span {
+  color: #fff;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__btn:hover span, .cp-performance-motor-v3 .cm-gallery-tab__btn:focus span {
+  color: #fff;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__btn span {
+  color: #7c7c7c;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__arrow {
+  pointer-events: auto;
+  background: -webkit-gradient(linear, left bottom, left top, from(rgba(15, 15, 15, 0.2)), to(rgba(15, 15, 15, 0.2))), #0F0F0F;
+  background: -webkit-linear-gradient(bottom, rgba(15, 15, 15, 0.2), rgba(15, 15, 15, 0.2)), #0F0F0F;
+  background: linear-gradient(0deg, rgba(15, 15, 15, 0.2), rgba(15, 15, 15, 0.2)), #0F0F0F;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__arrow:before {
+  background: url("../../../../../../etc.clientlibs/genesis-p2/global/clientlibs/clientlib-basepage/resources/images/ico-tab-arrow-darkgray.svg") no-repeat center/contain;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab__arrow:after {
+  background: -webkit-gradient(linear, right top, left top, from(#0F0F0F), to(rgba(15, 15, 15, 0)));
+  background: -webkit-linear-gradient(right, #0F0F0F 0%, rgba(15, 15, 15, 0) 100%);
+  background: linear-gradient(270deg, #0F0F0F 0%, rgba(15, 15, 15, 0) 100%);
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab .cm-gallery-tab__visual {
+  display: none;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab .cm-gallery-tab__visual.active {
+  display: block;
+}
+
+.cp-performance-motor-v3 .cm-gallery-tab .cm-gallery-tab__visual-wrap {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  -webkit-transform: translate(0, -50%);
+  -ms-transform: translate(0, -50%);
+  transform: translate(0, -50%);
+}
+
+@media screen and (max-width: 1919px) {
+  .cp-performance-motor-v3__headline {
+    left: 120px;
+    left: 12rem;
+  }
+}
+
+@media screen and (max-width: 1599px) {
+  .cp-performance-motor-v3__headline {
+    left: 100px;
+    left: 10rem;
+  }
+}
+
+@media screen and (max-width: 1359px) {
+  .cp-performance-motor-v3__headline {
+    left: 76px;
+    left: 7.6rem;
+  }
+}
+
+@media (max-width: 1199px) {
+  .cp-performance-motor-v3__title {
+    font-size: 24px;
+    font-size: 2.4rem;
+  }
+  .cp-performance-motor-v3__sub {
+    font-size: 14px;
+    font-size: 1.4rem;
+    line-height: 1.1;
+  }
+  .cp-performance-motor-v3__text {
+    font-weight: 300;
+    font-size: 20px;
+    font-size: 2rem;
+  }
+  .cp-performance-motor-v3__text span {
+    font-size: 72px;
+    font-size: 7.2rem;
+  }
+  .cp-performance-motor-v3__desc {
+    font-size: 16px;
+    font-size: 1.6rem;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__list {
+    width: 400px;
+    width: 40rem;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__panel {
+    width: 400px;
+    width: 40rem;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__panel-text {
+    width: 400px;
+    width: 40rem;
+  }
+}
+
+@media (max-width: 1023px) {
+  .cp-performance-motor-v3 .is-mo {
+    display: block;
+  }
+  .cp-performance-motor-v3 .is-pc {
+    display: none;
+  }
+  .cp-performance-motor-v3__inner {
+    padding-left: 0px;
+    padding-left: 0rem;
+    padding-right: 0px;
+    padding-right: 0rem;
+    margin-top: 0px;
+    margin-top: 0rem;
+    overflow: hidden;
+  }
+  .cp-performance-motor-v3__headline {
+    top: 60px;
+    top: 6rem;
+    left: 20px;
+    left: 2rem;
+  }
+  .cp-performance-motor-v3__img {
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+  }
+  .cp-performance-motor-v3__img-wrap {
+    max-height: 250vw;
+  }
+  .cp-performance-motor-v3__sub-wrap-grop {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+    flex-direction: column;
+  }
+  .cp-performance-motor-v3__sub-wrap {
+    padding-top: 40px;
+    padding-top: 4rem;
+    margin-right: 0;
+  }
+  .cp-performance-motor-v3__sub-wrap:first-of-type {
+    padding-top: 0;
+    padding-top: 0;
+  }
+  .cp-performance-motor-v3__sub-wrap {
+    display: block;
+  }
+  .cp-performance-motor-v3__sub-wrap:first-child .cp-performance-contents__motor-sub {
+    padding-top: 40px;
+    padding-top: 4rem;
+  }
+  .cp-performance-motor-v3__text {
+    font-weight: 300;
+  }
+  .cp-performance-motor-v3__text-wrap {
+    position: static;
+    width: 100%;
+    -webkit-transform: translate(0, 0%);
+    -ms-transform: translate(0, 0%);
+    transform: translate(0, 0%);
+    padding-bottom: 0px;
+    padding-bottom: 0rem;
+    margin-right: auto;
+    margin-left: auto;
+    opacity: 1;
+  }
+  .cp-performance-motor-v3__text-inr {
+    display: block;
+    margin-top: 0px;
+    margin-top: 0rem;
+  }
+  .cp-performance-motor-v3__desc {
+    width: 100%;
+    margin-top: 40px;
+    margin-top: 4rem;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__box-wrap {
+    left: 0;
+    -webkit-transform: translate(0, 0) translate(0, 0);
+    -ms-transform: translate(0, 0) translate(0, 0);
+    transform: translate(0, 0) translate(0, 0);
+    width: auto;
+    max-width: none;
+    margin: 30px 0 0;
+    margin: 3rem 0 0;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__list {
+    width: auto;
+    padding-left: 20px;
+    padding-left: 2rem;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__list::after {
+    width: -webkit-calc(var(--underLineWidth) * 1px - 20px);
+    width: calc(var(--underLineWidth) * 1px - 20px);
+    left: 20px;
+    left: 2rem;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__panel {
+    padding-top: 36px;
+    padding-top: 3.6rem;
+    width: 100%;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__panel-text {
+    padding: 0 0 100px 0;
+    padding: 0 0 10rem 0;
+    width: 100%;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__btn-wrap {
+    padding-right: 20px;
+    padding-right: 2rem;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__panels {
+    padding: 0 20px;
+    padding: 0 2rem;
+  }
+  .cp-performance-motor-v3 .cm-gallery-tab__visual-wrap {
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    left: 50%;
+    width: 100%;
+  }
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="JP Mega Menu" option="View">
+        <message>
+               <![CDATA[Select to create Builder dropdown for this menu Item]]>
+        </message>
+	</layout>
+	<fields name="request">
+		<fieldset name="request"
+			addfieldpath="">
+			<field
+				name="modal"
+				type="sql"
+				default=""
+				label="Select Builder Module"
+				description = "Builder modules only listed here"
+				query="SELECT id, title FROM #__modules WHERE module = 'mod_yootheme_builder'"
+				key_field="id"
+				value_field="title"
+				required="true"
+				header="Please select your option"
+				/>
+		</fieldset>
+	</fields>
+
+	
+</metadata>

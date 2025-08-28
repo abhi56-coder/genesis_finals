@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+	<name>mod_next_prev_menu</name>
+	<author>Joomla! Project</author>
+	<creationDate>July 2004</creationDate>
+	<copyright>(C) 2005 Open Source Matters, Inc.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>admin@joomla.org</authorEmail>
+	<authorUrl>www.joomla.org</authorUrl>
+	<version>3.0.0</version>
+	<description>Show child articles nav bar</description>
+
+	<customContent />
+
+	<files>
+		<filename module="mod_next_prev_menu">mod_next_prev_menu.php</filename>
+		<folder>tmpl</folder>
+	</files>
+	<config>
+		
+	</config>
+</extension>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" version="1.7" group="system" method="upgrade">
+	<name>System - Add Custom CSS</name>
+	<creationDate>2013-07-01</creationDate>
+	<author>Ignis</author>
+	<authorEmail>Vipin</authorEmail>
+	<authorUrl></authorUrl>
+	<copyright>All rights reserved</copyright>
+	<license>GPL 2.0</license>
+	<version>1.0.0</version>
+	<description><![CDATA[<hr><p class="lead">Load your custom CSS file after all other CSS files and override the styles of the template and the other extensions.</p>]]></description>
+	<files>
+		<filename plugin="addcustomcss">addcustomcss.php</filename>
+		<filename>index.html</filename>
+		<filename>custom.css</filename>
+	</files>
+	<languages>
+		<language tag="en-GB">en-GB.plg_system_addcustomcss.ini</language>
+	</languages>
+	<config>
+		<fields name="params" addfieldpath="plugins/system/addcustomcss/addcustomcss/admin">
+			
+		</fields>
+	</config>
+	
+</extension>

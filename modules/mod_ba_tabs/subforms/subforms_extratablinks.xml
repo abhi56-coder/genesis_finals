@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset>
+		<field name="title" type="text" label="Tab Title" />
+<field name="link" type="menuitem" label="Select Menu" />
+        </fieldset>     
+</form>

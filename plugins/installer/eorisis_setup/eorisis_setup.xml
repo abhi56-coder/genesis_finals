@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" version="3.0.0" group="installer" method="upgrade">
+	<title>Eorisis Setup</title>
+	<version>3.6.1</version>
+	<creationDate>April 17, 2025</creationDate>
+	<author>Eorisis</author>
+	<authorUrl>https://eorisis.com</authorUrl>
+	<authorEmail>support@eorisis.com</authorEmail>
+	<support_email>support@eorisis.com</support_email>
+	<support_uri>/contact/support</support_uri>
+	<copyright>Copyright (C) 2011-2025 EORISIS. All Rights Reserved.</copyright>
+	<license>GNU General Public License version 2; See https://eorisis.com/gpl</license>
+	<compatibility>Joomla 3.0.0 or higher</compatibility>
+	<created>13 October 2014</created>
+	<app_uri>/shop/software/joomla/setup</app_uri>
+	<element>eorisis_setup</element>
+	<name>PLG_INSTALLER_EORISIS_SETUP</name>
+	<description>PLG_INSTALLER_EORISIS_SETUP_XML_DESCRIPTION</description>
+	<scriptfile>framework/install/eorisis_installer.php</scriptfile>
+	<min_php_version>7.0.0</min_php_version>
+	<files>
+		<filename plugin="eorisis_setup">eorisis_setup.php</filename>
+		<folder>framework</folder>
+		<filename>.htaccess</filename>
+		<filename>licence.txt</filename>
+		<filename>web.config</filename>
+	</files>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_installer_eorisis_setup.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_installer_eorisis_setup.sys.ini</language>
+		<language tag="el-GR">el-GR/el-GR.plg_installer_eorisis_setup.ini</language>
+		<language tag="el-GR">el-GR/el-GR.plg_installer_eorisis_setup.sys.ini</language>
+	</languages>
+	<media destination="eorisis-setup" folder="media">
+		<folder>assets</folder>
+	</media>
+	<config>
+		<fields name="params" addfieldpath="/plugins/installer/eorisis_setup/framework/fields">
+			<!-- Basic -->
+			<fieldset name="basic" label="EO_PLG">
+				<field name="basic" type="basic" />
+			</fieldset>
+			<!-- Options -->
+			<fieldset name="options" label="EO_OPT">
+				<field name="notices" label="EO_NOTICES" type="onoff" default="1" help="EO_NOTICES_HELP" />
+			</fieldset>
+			<!-- Updates -->
+			<fieldset name="updates" label="EO_UPDATES">
+				<field name="updates" type="updates" />
+			</fieldset>
+			<!-- Documentation -->
+			<fieldset name="doc" label="EO_DOCUMENTATION">
+				<field type="eospacer" label="EO_NOTICES_HELP" />
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" priority="1" name="Eorisis Setup">https://updates.eorisis.net/setup/extension.xml</server>
+	</updateservers>
+</extension>

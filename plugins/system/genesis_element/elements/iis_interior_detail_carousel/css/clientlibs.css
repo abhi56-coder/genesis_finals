@@ -1,0 +1,248 @@
+.cp-interior-detail-carousel {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.cp-interior-detail-carousel * {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.cp-interior-detail-carousel .is-pc {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+}
+
+.cp-interior-detail-carousel .is-mo {
+  display: none;
+}
+
+.cp-interior-detail-carousel {
+  overflow: hidden;
+}
+
+.cp-interior-detail-carousel.type-dark {
+  background: #000;
+}
+
+.cp-interior-detail-carousel.type-dark .cp-interior-detail-carousel__title {
+  color: #fff;
+}
+
+.cp-interior-detail-carousel.type-dark .cp-interior-detail-carousel__desc {
+  color: #7c7c7c;
+}
+
+.cp-interior-detail-carousel__inner {
+  padding: 12.68519vh 140px;
+  padding: 12.68519vh 14rem;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1920px;
+  max-width: 192rem;
+  min-height: -webkit-calc(100vh - 60px);
+  min-height: calc(100vh - 60px);
+  min-height: calc(100vh - 60px);
+  scrollbar-width: none;
+  will-change: transfrom;
+}
+
+.cp-interior-detail-carousel__inner::-webkit-scrollbar {
+  display: none;
+}
+
+.cp-interior-detail-carousel__container {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  gap: 20px;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.cp-interior-detail-carousel__item {
+  width: 62.222222222222vh;
+  position: relative;
+  max-width: 672px;
+  max-width: 67.2rem;
+}
+
+.cp-interior-detail-carousel__img, .cp-interior-detail-carousel__video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.cp-interior-detail-carousel__img-box, .cp-interior-detail-carousel__video-box {
+  position: relative;
+  width: 100%;
+  padding-bottom: 100%;
+}
+
+.cp-interior-detail-carousel__text-wrap {
+  margin-top: 30px;
+  margin-top: 3rem;
+  font-size: 0;
+}
+
+.cp-interior-detail-carousel__title, .cp-interior-detail-carousel__desc {
+  font-family: "genesis-text-office", sans-serif;
+  font-size: 20px;
+  font-size: 2rem;
+  line-height: 34px;
+  line-height: 3.4rem;
+  letter-spacing: -0.01em;
+}
+
+.cp-interior-detail-carousel__title {
+  color: #000;
+}
+
+.cp-interior-detail-carousel__desc {
+  color: #767676;
+}
+
+.cp-interior-detail-carousel__disclaimer {
+  display: block;
+  margin-top: 28px;
+  margin-top: 2.8rem;
+  color: #7C7C7C;
+  font-size: 14px;
+  font-size: 1.4rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.56;
+  letter-spacing: -0.01em;
+}
+
+.cp-interior-detail-carousel.size-medium .cp-interior-detail-carousel__container.is-pc .cp-interior-detail-carousel__item {
+  max-width: 457px;
+  max-width: 45.7rem;
+}
+
+.cp-interior-detail-carousel.size-medium .cp-interior-detail-carousel__container.is-pc .cp-interior-detail-carousel__title, .cp-interior-detail-carousel.size-medium .cp-interior-detail-carousel__container.is-pc .cp-interior-detail-carousel__desc {
+  font-size: 18px;
+  font-size: 1.8rem;
+  line-height: 30px;
+  line-height: 3rem;
+}
+
+.cp-interior-detail-carousel.size-small .cp-interior-detail-carousel__container.is-pc .cp-interior-detail-carousel__item {
+  max-width: 395px;
+  max-width: 39.5rem;
+}
+
+.cp-interior-detail-carousel.size-small .cp-interior-detail-carousel__container.is-pc .cp-interior-detail-carousel__title, .cp-interior-detail-carousel.size-small .cp-interior-detail-carousel__container.is-pc .cp-interior-detail-carousel__desc {
+  font-size: 16px;
+  font-size: 1.6rem;
+  line-height: 28px;
+  line-height: 2.8rem;
+}
+
+@media screen and (max-width: 1919px) {
+  .cp-interior-detail-carousel__inner {
+    padding: 12.68519vh 120px;
+    padding: 12.68519vh 12rem;
+  }
+}
+
+@media screen and (max-width: 1599px) {
+  .cp-interior-detail-carousel__inner {
+    padding: 12.68519vh 100px;
+    padding: 12.68519vh 10rem;
+  }
+}
+
+@media screen and (max-width: 1359px) {
+  .cp-interior-detail-carousel__inner {
+    padding: 12.68519vh 76px;
+    padding: 12.68519vh 7.6rem;
+  }
+}
+
+@media (max-width: 1199px) {
+  .cp-interior-detail-carousel__disclaimer {
+    margin-top: 12px;
+    margin-top: 1.2rem;
+    font-size: 12px;
+    font-size: 1.2rem;
+    line-height: 150%;
+  }
+}
+
+@media (max-width: 1023px) {
+  .cp-interior-detail-carousel .is-pc {
+    display: none;
+  }
+  .cp-interior-detail-carousel .is-mo {
+    display: block;
+  }
+  .cp-interior-detail-carousel__container {
+    gap: 12px;
+  }
+  .cp-interior-detail-carousel__inner {
+    min-height: -webkit-calc(100vh - 52px);
+    min-height: calc(100vh - 52px);
+    min-height: calc(100vh - 52px);
+    padding: 120px 20px;
+    padding: 12rem 2rem;
+  }
+  .cp-interior-detail-carousel__item {
+    width: 77.333vw;
+  }
+  .cp-interior-detail-carousel__img-box {
+    padding-bottom: 142.372881%;
+  }
+  .cp-interior-detail-carousel__video-box {
+    position: static;
+    padding-bottom: 0;
+  }
+  .cp-interior-detail-carousel__toggle-btn {
+    top: 26px;
+    top: 2.6rem;
+    right: 27px;
+    right: 2.7rem;
+  }
+  .cp-interior-detail-carousel__toggle-btn:after {
+    top: -webkit-calc(50% + 6px);
+    top: calc(50% + 6px);
+    left: -webkit-calc(50% + 5px);
+    left: calc(50% + 5px);
+  }
+  .cp-interior-detail-carousel__text-wrap {
+    margin-top: 24px;
+    margin-top: 2.4rem;
+    width: 87%;
+  }
+  .cp-interior-detail-carousel__title, .cp-interior-detail-carousel__desc {
+    font-size: 16px;
+    font-size: 1.6rem;
+  }
+  .cp-interior-detail-carousel__swiper {
+    padding: 0;
+  }
+  .cp-interior-detail-carousel .cm-swiper-cards__desc-inr {
+    font-size: 0;
+  }
+  .cp-interior-detail-carousel .cm-swiper-cards__title,
+  .cp-interior-detail-carousel .cm-swiper-cards__desc {
+    font-size: 16px;
+    font-size: 1.6rem;
+  }
+  .cp-interior-detail-carousel .cm-swiper-cards__desc {
+    color: #7c7c7c;
+  }
+}

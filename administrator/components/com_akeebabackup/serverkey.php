@@ -1,0 +1,1 @@
+<?php defined('AKEEBAENGINE') or die(); define('AKEEBA_SERVERKEY', 'EOkIpcRBQTQMtPnDYvt6yYf+vHG/bHqHLnKOm3Gt/MI2CwXoLNAKbv3kOUoi4MLZTZTbjpjs0z1z5AmYzx22Ig=='); ?>

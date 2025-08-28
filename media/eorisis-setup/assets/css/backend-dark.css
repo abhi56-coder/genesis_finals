@@ -1,0 +1,69 @@
+/* -----------------------------------------------------
+ * Software: Eorisis Framework
+ * Author: Eorisis
+ * Author URI: https://eorisis.com
+ * Copyright (C) 2011-2025 EORISIS. All Rights Reserved.
+ * License: Eorisis License: https://eorisis.com/license
+ * Terms of Service: https://eorisis.com/tos
+ * ----------------------------------------------------- */
+
+@media (prefers-color-scheme:dark)
+{
+	.help-tip img
+	{
+		filter:invert(100%);
+	}
+
+	.help-tip span
+	{
+	    box-shadow:0 0 10px 0 #333;
+	}
+
+	.eo-info .ext-img img
+	{
+		border-color:#666;
+	}
+
+	.eo-info h1
+	{
+		color:white;
+	}
+
+	#server-version,
+	.ver,
+	#eo-dl-update,
+	#eo-version-no
+	{
+		color:#92C175;
+	}
+
+	.eo-info a,
+	.eo-info a:link,
+	.eo-info a:visited,
+	.eo-info .ver.blue,
+	.eo-info span#eo-dl-update.blue
+	{
+		color:#99CCE4;
+	}
+
+	.eo-info span#eo-version-no.error,
+	.eo-info span#eo-dl-update.error
+	{
+		color:white;
+	}
+
+	.eo-info .social img
+	{
+		filter:invert(100%);
+	}
+
+	joomla-tab button[aria-controls="attrib-doc"] /* J4 */
+	{
+		color:black !important;
+	}
+
+	#toolbar joomla-toolbar-button[id^="toolbar-Modal"] button span.icon-info
+	{
+		color:white;
+	}
+}

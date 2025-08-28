@@ -1,0 +1,15 @@
+.div_category_name, .div_service_name {font: 50px/62px 'GenesisSansHead-Light';
+    text-align: center; max-width: 95wh;}
+
+.div_category_details {font: 16px/20px 'GenesisSansText-Regular';
+    /*max-width: 435px;*/
+    width: 100%;
+    margin: 0 auto;
+    padding: 25px;}
+.div_category_details img, .div_service_details img {max-width: none !important;}
+.row.timeslotrow{margin-right: 0; margin-left: 0;}
+#calendardetails .input-small {width: 82px!important;background-color: #d4d2d2;padding: 1px 5px !important;color: #000;}
+#calendardetails .btn .btn-warning {background-color: black; border-color: black; color: white; text-transform: uppercase; font-size: 200%;}
+#calendardetails:hover .btn .btn-warning {background-color: white; border-color: black; color: black;}
+div[class$="-warning"], div[class$="-danger"] {background-color: #a36b4f !important;}
+.timeslots.divtimeslots {background-color: #a36b4f !important;}

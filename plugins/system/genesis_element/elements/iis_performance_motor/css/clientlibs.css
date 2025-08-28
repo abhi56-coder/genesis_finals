@@ -1,0 +1,318 @@
+.cp-performance-motor {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  overflow: hidden;
+  background: #000000;
+  color: #fff;
+  min-height: -webkit-calc(100lvh + 2000px - 60px);
+  min-height: calc(100lvh + 2000px - 60px);
+}
+
+.cp-performance-motor .is-mo {
+  display: none;
+}
+
+.cp-performance-motor .is-pc {
+  display: block;
+}
+
+.cp-performance-motor__inner {
+  position: relative;
+  max-width: 1920px;
+  max-width: 192rem;
+  margin: 0 auto 0px;
+  padding: 0 140px;
+  padding: 0 14rem;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  min-height: -webkit-calc(100lvh - 60px);
+  min-height: calc(100lvh - 60px);
+}
+
+.cp-performance-motor__img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.cp-performance-motor__img-wrap {
+  height: -webkit-calc(100lvh - 60px);
+  height: calc(100lvh - 60px);
+  max-height: 150vw;
+  position: relative;
+}
+
+.cp-performance-motor__img--0 {
+  z-index: 1;
+}
+
+.cp-performance-motor__img img {
+  width: 100%;
+}
+
+.cp-performance-motor__title {
+  font-size: 32px;
+  font-size: 3.2rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.cp-performance-motor__sub {
+  font-size: 16px;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  color: #7C7C7C;
+}
+
+.cp-performance-motor__sub-wrap {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.cp-performance-motor__headline {
+  position: absolute;
+  top: 100px;
+  top: 10rem;
+  left: -webkit-calc(50% - 820px);
+  left: calc(50% - 820px);
+  left: calc(50% - 820px);
+  max-width: 1640px;
+  max-width: 164rem;
+  z-index: 2;
+  padding: 0;
+}
+
+.cp-performance-motor__headline .cm-section-title {
+  padding: 0;
+}
+
+.cp-performance-motor__headline .cm-section-title__subtitle {
+  margin-bottom: 20px;
+  margin-bottom: 2rem;
+}
+
+.cp-performance-motor__headline .cm-section-title__title {
+  margin-top: 0;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 1.30;
+  letter-spacing: -0.01em;
+}
+
+.cp-performance-motor__text {
+  font-size: 24px;
+  font-size: 2.4rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.cp-performance-motor__text span {
+  font-family: "genesis-head-office-light", sans-serif;
+  font-weight: 300;
+  margin-right: 4px;
+  margin-right: 0.4rem;
+  font-size: 80px;
+  font-size: 8rem;
+  line-height: 1.26;
+  letter-spacing: -0.04em;
+}
+
+.cp-performance-motor__text-wrap {
+  position: absolute;
+  top: 50%;
+  left: 58.33%;
+  z-index: 10;
+  width: 28%;
+  -webkit-transform: translate(0, 50%);
+  -ms-transform: translate(0, 50%);
+  transform: translate(0, 50%);
+  font-weight: 400;
+  opacity: 0;
+}
+
+.cp-performance-motor__text-inr {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  gap: 16.85%;
+  margin-top: 30px;
+  margin-top: 3rem;
+}
+
+.cp-performance-motor__rpm {
+  font-size: 16px;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.cp-performance-motor__desc {
+  margin-top: 80px;
+  font-size: 20px;
+  font-size: 2rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: #7C7C7C;
+}
+
+@media screen and (max-width: 1919px) {
+  .cp-performance-motor__inner {
+    padding: 0 120px;
+    padding: 0 12rem;
+  }
+  .cp-performance-motor__headline {
+    left: 120px;
+    left: 12rem;
+  }
+  .cp-performance-motor__headline .cm-section-title {
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 1599px) {
+  .cp-performance-motor__inner {
+    padding: 0 100px;
+    padding: 0 10rem;
+  }
+  .cp-performance-motor__headline {
+    left: 100px;
+    left: 10rem;
+  }
+  .cp-performance-motor__headline .cm-section-title {
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 1359px) {
+  .cp-performance-motor__inner {
+    padding: 0 76px;
+    padding: 0 7.6rem;
+  }
+  .cp-performance-motor__headline {
+    left: 76px;
+    left: 7.6rem;
+  }
+  .cp-performance-motor__headline .cm-section-title {
+    padding: 0;
+  }
+}
+
+@media (max-width: 1199px) {
+  .cp-performance-motor__title {
+    font-size: 24px;
+    font-size: 2.4rem;
+  }
+  .cp-performance-motor__sub {
+    font-size: 14px;
+    font-size: 1.4rem;
+    line-height: 1.1;
+  }
+  .cp-performance-motor__text {
+    font-weight: 300;
+    font-size: 20px;
+    font-size: 2rem;
+  }
+  .cp-performance-motor__text span {
+    font-size: 72px;
+    font-size: 7.2rem;
+  }
+  .cp-performance-motor__desc {
+    font-size: 16px;
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 1023px) {
+  .cp-performance-motor {
+    min-height: -webkit-calc(100lvh + 2000px - 52px);
+    min-height: calc(100lvh + 2000px - 52px);
+  }
+  .cp-performance-motor .is-mo {
+    display: block;
+  }
+  .cp-performance-motor .is-pc {
+    display: none;
+  }
+  .cp-performance-motor__inner {
+    min-height: -webkit-calc(100lvh - 52px);
+    min-height: calc(100lvh - 52px);
+    padding-left: 0px;
+    padding-left: 0rem;
+    padding-right: 0px;
+    padding-right: 0rem;
+    margin-top: 0px;
+    margin-top: 0rem;
+    overflow: hidden;
+  }
+  .cp-performance-motor__headline {
+    top: 60px;
+    top: 6rem;
+    left: 20px;
+    left: 2rem;
+  }
+  .cp-performance-motor__img-wrap {
+    height: -webkit-calc(100lvh - 52px);
+    height: calc(100lvh - 52px);
+    max-height: 250vw;
+  }
+  .cp-performance-motor__sub {
+    padding-top: 40px;
+    padding-top: 4rem;
+  }
+  .cp-performance-motor__sub-wrap {
+    display: block;
+  }
+  .cp-performance-motor__sub-wrap:first-child .cp-performance-contents__motor-sub {
+    padding-top: 40px;
+    padding-top: 4rem;
+  }
+  .cp-performance-motor__text {
+    font-weight: 300;
+  }
+  .cp-performance-motor__text-wrap {
+    position: static;
+    width: auto;
+    -webkit-transform: translate(0, 0%);
+    -ms-transform: translate(0, 0%);
+    transform: translate(0, 0%);
+    padding-left: 20px;
+    padding-left: 2rem;
+    padding-right: 52px;
+    padding-right: 5.2rem;
+    padding-bottom: 0px;
+    padding-bottom: 0rem;
+    margin-right: auto;
+    margin-left: auto;
+    opacity: 1;
+  }
+  .cp-performance-motor__text-inr {
+    display: block;
+    margin-top: 0px;
+    margin-top: 0rem;
+  }
+  .cp-performance-motor__rpm {
+    font-size: 14px;
+    font-size: 1.4rem;
+    line-height: 1.1;
+  }
+  .cp-performance-motor__desc {
+    width: 100%;
+    margin-top: 40px;
+    margin-top: 4rem;
+  }
+}

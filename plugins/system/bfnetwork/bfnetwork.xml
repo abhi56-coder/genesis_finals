@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<extension version="2.5" type="plugin" group="system" method="upgrade">
+    <name>mySites.guru Secure Plugin</name>
+    <author>Blue Flame Digital Solutions Limited.</author>
+    <creationDate>2015-03-08</creationDate>
+    <copyright>Copyright (C) 2020 Blue Flame Digital Solutions Limited. All rights reserved / Phil Taylor.</copyright>
+    <license>http://www.gnu.org/copyleft/gpl.html GNU/GPL</license>
+    <authorEmail>phil@phil-taylor.com</authorEmail>
+    <authorUrl>www.phil-taylor.com</authorUrl>
+    <version>n/a</version>
+    <description><![CDATA[
+        Your connector is now installed - You do not need to do anything else in your Joomla site, please return to mySites.guru to continue...
+	]]></description>
+    <files>
+        <filename plugin="bfnetwork">bfnetwork.php</filename>
+        <folder>bfnetwork</folder>
+    </files>
+    <scriptfile>install.bfnetwork.php</scriptfile>
+    <params/>
+    <compatibility>
+        <version>4</version>
+    </compatibility>
+</extension>

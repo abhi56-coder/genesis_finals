@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.4" type="plugin" group="system" method="upgrade">
+    <name>JP Mega Menu</name>
+    <creationDate>APR 2022</creationDate>
+    <copyright>Copyright (C) 2021. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <author>Claes Norin</author>
+    <authorEmail>support@joomlapro.com</authorEmail>
+    <authorUrl>http://joomlapro.com</authorUrl>
+    <version>1.11</version>
+    <description>
+   		 <![CDATA[<html>
+			<table class="table">
+			   <tr><td><h3 style="margin-bottom:10px;">This extension is downloaded from joomlapro.com</h3><hr style="margin:10px 0 !important;">Scandinavian web agency who is professionals in Joomla®! Find out more on <a href="http://joomlapro.com/" target="_blank">joomlapro.com</a> and <a href="http://extensions.joomlapro.com/" target="_blank">extensions.joomlapro.com</a></td>
+			   </tr>
+			   <tr>
+			   <td colspan="2" style="text-align:right; padding:10px 0 0 0; border-bottom:0px none">
+			   <a href="http://joomlaproffs.se/" target="_blank"><img src="http://joomlapro.com/images/logo2.png"></a>
+			   </td>
+			   </tr>
+		   </table>
+		     ]]>
+        </description>
+    <files>
+        <filename plugin="jp_mega_menu">jp_mega_menu.php</filename>
+		<folder>megamenu</folder>
+    </files>
+	<config>
+		<fields name="params">
+			<fieldset name="basic" addfieldpath="/plugins/system/jp_mega_menu/megamenu/fields">
+				
+				<field type="headtext" name="headtext" />
+				<field class="downloadkey" 	name="download_key" type="text" label="Download ID"  description="Download Id" default="" />	
+				<field 	name="mobile_nav"	type="radio" class="btn-group btn-group-yesno"	label="Collapsing Mobile Menues"	description="" default="0">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field> 
+		   </fieldset>
+		</fields>
+    </config>
+</extension>

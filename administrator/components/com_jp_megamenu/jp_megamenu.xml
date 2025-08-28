@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.0" method="upgrade">
+    <name>com_jp_megamenu</name>
+    <creationDate>APR 2021</creationDate>
+    <copyright>2021 JoomlaPro</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <author>Claes Norin</author>
+    <authorEmail>info@joomlapro.com</authorEmail>
+    <authorUrl>extensions.joomlapro.com</authorUrl>
+    <version>1.11</version>
+    <description>COM_JP_MEGAMENU_XML_DESCRIPTION</description>
+    <files folder="site">
+        <filename>index.html</filename>
+        <filename>jp_megamenu.php</filename>
+        <folder>views</folder>
+    </files>
+    
+    
+	
+	<administration>
+		<files folder="administrator">
+			<filename>index.html</filename>
+		</files>
+		<languages folder="administrator/languages">  
+			<language tag="en-GB">en-GB/en-GB.com_jp_megamenu.ini</language>
+			<language tag="en-GB">en-GB/en-GB.com_jp_megamenu.sys.ini</language>
+        </languages>
+    </administration>
+    
+    <config>
+        <fields name="params">
+            <fieldset name="component">
+                <field name="save_history" default="0" />
+            </fieldset>
+        </fields>
+    </config>
+    
+</extension>

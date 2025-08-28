@@ -1,0 +1,287 @@
+.cp-full-width-overview-list {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.cp-full-width-overview-list * {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.cp-full-width-overview-list .is-pc {
+  display: block;
+}
+
+.cp-full-width-overview-list .is-mo {
+  display: none;
+}
+
+.cp-full-width-overview-list {
+  overflow: hidden;
+  background: #fff;
+  padding-bottom: 0;
+  padding-bottom: 0;
+}
+
+.cp-full-width-overview-list__inner {
+  position: relative;
+  height: 100vh;
+}
+
+.cp-full-width-overview-list .cm-overlap-cards {
+  margin-bottom: 0;
+}
+
+.cp-full-width-overview-list .cm-section-desc {
+  margin-top: 40px;
+  margin-top: 4rem;
+}
+
+.cp-full-width-overview-list .cm-section-btn {
+  display: block;
+  margin-top: 28px;
+  margin-top: 2.8rem;
+}
+
+.cp-full-width-overview-list__headline {
+  width: 533px;
+  width: 53.3rem;
+  pointer-events: none;
+}
+
+.cp-full-width-overview-list__headline .cm-overlap-cards .is-pc {
+  display: block;
+}
+
+.cp-full-width-overview-list__headline .cm-section-title__title {
+  color: #fff;
+}
+
+.cp-full-width-overview-list__headline .cm-section-desc__text,
+.cp-full-width-overview-list__headline .cm-section-title__subtitle {
+  color: #fff;
+  opacity: 0.5;
+}
+
+.cp-full-width-overview-list__headline-inner {
+  width: 100%;
+  max-width: 1920px;
+  max-width: 192rem;
+  margin: 0 auto;
+  padding: 140px 120px;
+  padding: 14rem 12rem;
+}
+
+.cp-full-width-overview-list__headline-wrap {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  -webkit-box-align: end;
+  -webkit-align-items: flex-end;
+  -ms-flex-align: end;
+  align-items: flex-end;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 30;
+}
+
+.cp-full-width-overview-list__overlap-cards {
+  position: relative;
+  height: 100%;
+}
+
+.cp-full-width-overview-list__full-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 40px;
+  margin-bottom: 4rem;
+  z-index: 20;
+}
+
+.cp-full-width-overview-list__full-wrap .cm-overlap-cards__img-inr {
+  width: 100vw;
+  height: 100vh;
+}
+
+.cp-full-width-overview-list__full-img {
+  width: 100%;
+  height: 100%;
+  object-position: left center;
+}
+
+.cp-full-width-overview-list__full-img.cm-overlap-cards__img {
+  margin-top: 0;
+}
+
+.cp-full-width-overview-list__dim {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 1;
+}
+
+.cp-full-width-overview-list .cm-overlap-cards {
+  left: auto;
+  -webkit-transform: none;
+  -ms-transform: none;
+  transform: none;
+}
+
+.cp-full-width-overview-list .cm-overlap-cards__info:first-child .cm-overlap-cards__tab,
+.cp-full-width-overview-list .cm-overlap-cards__info:first-child .cm-section-btn {
+  visibility: visible !important;
+}
+
+.cp-full-width-overview-list .cm-overlap-cards__info-wrap {
+  z-index: 40;
+}
+
+.cp-full-width-overview-list .cm-overlap-cards__title,
+.cp-full-width-overview-list .cm-overlap-cards__desc {
+  line-height: 1.3;
+}
+
+.cp-full-width-overview-list .cm-overlap-cards__img img {
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.cp-full-width-overview-list sup {
+  font-size: 0.75em;
+  vertical-align: top;
+}
+
+.cp-full-width-overview-list.type-dark {
+  background: #000;
+}
+
+@media screen and (max-width: 1919px) {
+  .cp-full-width-overview-list__headline-inner {
+    padding: 120px;
+    padding: 12rem;
+  }
+}
+
+@media screen and (max-width: 1599px) {
+  .cp-full-width-overview-list__headline-inner {
+    padding: 100px;
+    padding: 10rem;
+  }
+}
+
+@media screen and (max-width: 1359px) {
+  .cp-full-width-overview-list__headline-inner {
+    padding: 76px;
+    padding: 7.6rem;
+  }
+}
+
+@media (max-width: 1023px) {
+  .cp-full-width-overview-list .is-pc {
+    display: none;
+  }
+  .cp-full-width-overview-list .is-mo {
+    display: block;
+  }
+  .cp-full-width-overview-list__dim {
+    z-index: 2;
+  }
+  .cp-full-width-overview-list__inner {
+    height: auto;
+  }
+  .cp-full-width-overview-list__headline {
+    width: 302px;
+    width: 30.2rem;
+  }
+  .cp-full-width-overview-list__headline-wrap {
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    -ms-grid-row-align: center;
+    align-items: center;
+  }
+  .cp-full-width-overview-list__headline-inner {
+    padding: 20px;
+    padding: 2rem;
+  }
+  .cp-full-width-overview-list__headline .cm-section-title__title {
+    width: 248px;
+    width: 24.8rem;
+  }
+  .cp-full-width-overview-list__overlap-cards-mo {
+    position: relative;
+    overflow: hidden;
+  }
+  .cp-full-width-overview-list__cards-container {
+    padding: 60px 20px 120px;
+    padding: 6rem 2rem 12rem;
+  }
+  .cp-full-width-overview-list__card .cm-overlap-cards__title,
+  .cp-full-width-overview-list__card .cm-overlap-cards__desc {
+    font-family: "genesis-text-office", sans-serif;
+    font-size: 16px;
+    font-size: 1.6rem;
+    line-height: 1.3;
+  }
+  .cp-full-width-overview-list__card .cm-section-btn {
+    display: block;
+    margin-top: 20px;
+    margin-top: 2rem;
+  }
+  .cp-full-width-overview-list__card + .cp-full-width-overview-list__card {
+    margin-top: 64px;
+    margin-top: 6.4rem;
+  }
+  .cp-full-width-overview-list__text-wrap {
+    width: 88%;
+    margin-top: 24px;
+    margin-top: 2.4rem;
+  }
+  .cp-full-width-overview-list__img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+  }
+  .cp-full-width-overview-list__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .cp-full-width-overview-list__img-full {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+  }
+  .cp-full-width-overview-list__img-box {
+    position: relative;
+    width: 100%;
+    padding-bottom: 125%;
+  }
+  .cp-full-width-overview-list sup {
+    font-size: 10px;
+    font-size: 1rem;
+  }
+}

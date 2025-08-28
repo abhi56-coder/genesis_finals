@@ -1,0 +1,393 @@
+.cp-expansion-panels {
+  overflow: hidden;
+  background: #000000;
+  color: #fff;
+}
+
+.cp-expansion-panels .is-mo {
+  display: none;
+}
+
+.cp-expansion-panels .is-pc {
+  display: block;
+}
+
+.cp-expansion-panels__inner {
+  position: relative;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  padding: 240px 0 259px 0;
+  padding: 24rem 0 25.9rem 0;
+  max-width: 1920px;
+  max-width: 192rem;
+  margin: 0 auto;
+}
+
+.cp-expansion-panels__text {
+  width: 50%;
+}
+
+.cp-expansion-panels__desc {
+  margin: 0px auto;
+  margin: 0rem auto;
+  padding: 0 140px;
+  padding: 0 14rem;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.cp-expansion-panels__accordion {
+  width: 50%;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  padding: 0 140px 0 10px;
+  padding: 0 14rem 0 1rem;
+}
+
+.cp-expansion-panels__accordion-item {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cp-expansion-panels__accordion-item:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cp-expansion-panels__accordion-item.is-active .cp-expansion-panels__accordion-ico::before {
+  -webkit-transform: rotate(-90deg);
+  -ms-transform: rotate(-90deg);
+  transform: rotate(-90deg);
+}
+
+.cp-expansion-panels__accordion-item.is-active .cp-expansion-panels__accordion-panel {
+  height: auto;
+  display: block;
+}
+
+.cp-expansion-panels__accordion-btn {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  position: relative;
+  width: 100%;
+  padding: 50px 0px;
+  padding: 5rem 0rem;
+  font-size: 24px;
+  font-size: 2.4rem;
+  line-height: 31.2px;
+  line-height: 3.12rem;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: -0.01rem;
+}
+
+.cp-expansion-panels__accordion-ico {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  right: 2rem;
+  width: 24px;
+  width: 2.4rem;
+  height: 24px;
+  height: 2.4rem;
+  margin-top: -10px;
+  margin-top: -1rem;
+}
+
+.cp-expansion-panels__accordion-ico::before {
+  content: "";
+  background-color: #fff;
+  position: absolute;
+  left: 50%;
+  width: 1px;
+  width: 0.1rem;
+  height: 100%;
+  -webkit-transition: .2s ease-in-out;
+  transition: .2s ease-in-out;
+}
+
+.cp-expansion-panels__accordion-ico::after {
+  content: "";
+  background-color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  height: 0.1rem;
+  margin-top: -1px;
+  margin-top: -0.1rem;
+}
+
+.cp-expansion-panels__accordion.expand-all .cp-expansion-panels__accordion-btn {
+  cursor: default;
+}
+
+.cp-expansion-panels__accordion.expand-all .cp-expansion-panels__accordion-ico {
+  display: none;
+}
+
+.cp-expansion-panels__accordion-panel {
+  overflow: hidden;
+  height: 0;
+}
+
+.cp-expansion-panels__accordion-panel-inner {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  -js-display: flex;
+  display: flex;
+  width: 100%;
+  padding-bottom: 50px;
+  padding-bottom: 5rem;
+}
+
+.cp-expansion-panels__accordion-panel-item {
+  -webkit-box-flex: 1;
+  -webkit-flex: 1;
+  -ms-flex: 1;
+  flex: 1;
+}
+
+.cp-expansion-panels__accordion-subtitle {
+  font-size: 16px;
+  font-size: 1.6rem;
+  line-height: 19.2px;
+  line-height: 1.92rem;
+  color: #7c7c77;
+  font-weight: 400;
+}
+
+.cp-expansion-panels__accordion-amount {
+  font-family: "genesis-head-office-light", sans-serif;
+  display: block;
+  position: relative;
+  font-weight: 400;
+  font-size: 80px;
+  font-size: 8rem;
+  line-height: 100.8px;
+  line-height: 10.08rem;
+  letter-spacing: -0.04em;
+}
+
+.cp-expansion-panels__accordion-amount span {
+  font-family: "genesis-text-office", sans-serif;
+  position: absolute;
+  bottom: 18px;
+  bottom: 1.8rem;
+  font-weight: 400;
+  font-size: 24px;
+  font-size: 2.4rem;
+  line-height: 30px;
+  line-height: 3rem;
+  letter-spacing: -0.02em;
+  margin-left: 2px;
+  margin-left: 0.2rem;
+}
+
+.cp-expansion-panels__accordion-label {
+  display: block;
+  font-size: 16px;
+  font-size: 1.6rem;
+  line-height: 19.2px;
+  line-height: 1.92rem;
+}
+
+.cp-expansion-panels .cm-section-title {
+  padding: 0px 140px;
+  padding: 0rem 14rem;
+  margin-bottom: 40px;
+  margin-bottom: 4rem;
+}
+
+.cp-expansion-panels .cm-section-title__title {
+  margin-top: 0;
+  margin-top: 0;
+  font-size: 44px;
+  font-size: 4.4rem;
+}
+
+.cp-expansion-panels .cm-section-desc__text {
+  width: 80%;
+  color: #7c7c7c;
+}
+
+@media (max-width: 1919px) {
+  .cp-expansion-panels__accordion {
+    padding: 0 120px 0 10px;
+    padding: 0 12rem 0 1rem;
+  }
+  .cp-expansion-panels__desc, .cp-expansion-panels .cm-section-title {
+    padding: 0px 120px;
+    padding: 0rem 12rem;
+  }
+}
+
+@media (max-width: 1599px) {
+  .cp-expansion-panels__accordion {
+    padding: 0 100px 0 10px;
+    padding: 0 10rem 0 1rem;
+  }
+  .cp-expansion-panels__accordion-amount {
+    font-size: 55px;
+    font-size: 5.5rem;
+  }
+  .cp-expansion-panels__desc, .cp-expansion-panels .cm-section-title {
+    padding: 0px 100px;
+    padding: 0rem 10rem;
+  }
+}
+
+@media (max-width: 1359px) {
+  .cp-expansion-panels__accordion {
+    padding: 0 76px 0 10px;
+    padding: 0 7.6rem 0 1rem;
+  }
+  .cp-expansion-panels__desc, .cp-expansion-panels .cm-section-title {
+    padding: 0px 76px;
+    padding: 0rem 7.6rem;
+  }
+}
+
+@media (max-width: 1199px) {
+  .cp-expansion-panels__accordion-btn {
+    font-size: 16px;
+    font-size: 1.6rem;
+    line-height: 1;
+  }
+  .cp-expansion-panels__accordion-subtitle {
+    font-size: 12px;
+    font-size: 1.2rem;
+    line-height: 14.4px;
+    line-height: 1.44rem;
+  }
+  .cp-expansion-panels__accordion-amount {
+    font-size: 52px;
+    font-size: 5.2rem;
+    line-height: 62.4px;
+    line-height: 6.24rem;
+  }
+  .cp-expansion-panels__accordion-amount span {
+    font-size: 14px;
+    font-size: 1.4rem;
+    line-height: 17.3px;
+    line-height: 1.73rem;
+  }
+  .cp-expansion-panels__accordion-label {
+    font-size: 12px;
+    font-size: 1.2rem;
+    line-height: 14.4px;
+    line-height: 1.44rem;
+  }
+  .cp-expansion-panels .cm-section-title__title {
+    font-size: 28px;
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 1023px) {
+  .cp-expansion-panels .is-mo {
+    display: block;
+  }
+  .cp-expansion-panels .is-pc {
+    display: none;
+  }
+  .cp-expansion-panels__inner {
+    display: block;
+    padding: 60px 0 80px 0;
+    padding: 6rem 0 8rem 0;
+  }
+  .cp-expansion-panels__text {
+    width: 100%;
+    margin-bottom: 80px;
+    margin-bottom: 8rem;
+  }
+  .cp-expansion-panels__desc {
+    padding: 0 20px;
+    padding: 0 2rem;
+  }
+  .cp-expansion-panels__accordion {
+    width: 100%;
+    padding: 0 20px;
+    padding: 0 2rem;
+  }
+  .cp-expansion-panels__accordion-btn {
+    padding: 32px 0px;
+    padding: 3.2rem 0rem;
+    font-size: 16px;
+    font-size: 1.6rem;
+    line-height: 1;
+  }
+  .cp-expansion-panels__accordion-ico {
+    display: inline-block;
+    right: 20px;
+    right: 2rem;
+    width: 14px;
+    width: 1.4rem;
+    height: 14px;
+    height: 1.4rem;
+    margin-top: -5.5px;
+    margin-top: -0.55rem;
+  }
+  .cp-expansion-panels__accordion-ico::before {
+    width: 1px;
+    width: 0.1rem;
+  }
+  .cp-expansion-panels__accordion-ico::after {
+    height: 1px;
+    height: 0.1rem;
+  }
+  .cp-expansion-panels__accordion-panel-inner {
+    padding-bottom: 46px;
+    padding-bottom: 4.6rem;
+  }
+  .cp-expansion-panels__accordion-subtitle {
+    font-size: 12px;
+    font-size: 1.2rem;
+    line-height: 14.4px;
+    line-height: 1.44rem;
+    margin-bottom: 8px;
+    margin-bottom: 0.8rem;
+  }
+  .cp-expansion-panels__accordion-amount {
+    font-size: 52px;
+    font-size: 5.2rem;
+    line-height: 62.4px;
+    line-height: 6.24rem;
+  }
+  .cp-expansion-panels__accordion-amount span {
+    bottom: 12px;
+    bottom: 1.2rem;
+    font-size: 14px;
+    font-size: 1.4rem;
+    line-height: 17.3px;
+    line-height: 1.73rem;
+  }
+  .cp-expansion-panels__accordion-label {
+    font-size: 12px;
+    font-size: 1.2rem;
+    line-height: 14.4px;
+    line-height: 1.44rem;
+    margin-top: 12px;
+    margin-top: 1.2rem;
+  }
+  .cp-expansion-panels .cm-section-title {
+    padding: 0 20px;
+    padding: 0 2rem;
+  }
+  .cp-expansion-panels .cm-section-title__title {
+    font-size: 28px;
+    font-size: 2.8rem;
+  }
+  .cp-expansion-panels .cm-section-desc__text {
+    width: 90%;
+    color: #7c7c7c;
+  }
+}

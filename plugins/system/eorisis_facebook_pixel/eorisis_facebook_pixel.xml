@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" version="1.6.0" group="system" method="upgrade">
+	<title>Eorisis Facebook Pixel</title>
+	<version>2.5.9</version>
+	<creationDate>February 5, 2024</creationDate>
+	<author>eorisis.com</author>
+	<authorUrl>https://eorisis.com</authorUrl>
+	<authorEmail>support@eorisis.com</authorEmail>
+	<support_email>support@eorisis.com</support_email>
+	<support_uri>/contact/support</support_uri>
+	<sales_email>sales@eorisis.com</sales_email>
+	<sales_uri>/contact/sales</sales_uri>
+	<copyright>Copyright (C) 2011-2024 EORISIS. All Rights Reserved.</copyright>
+	<license>GNU General Public License version 2; See https://eorisis.com/gpl</license>
+	<compatibility>Joomla 1.6 or higher</compatibility>
+	<created>13 October 2018</created>
+	<app_uri>/applications/facebook-pixel</app_uri>
+	<short_uri>facebook-pixel</short_uri>
+	<element>eorisis_facebook_pixel</element>
+	<name>PLG_SYSTEM_EORISIS_FACEBOOK_PIXEL</name>
+	<description>PLG_SYSTEM_EORISIS_FACEBOOK_PIXEL_XML_DESCRIPTION</description>
+	<scriptfile>framework/install/eorisis_installer.php</scriptfile>
+	<min_php_version>7.0.0</min_php_version>
+	<files>
+		<filename plugin="eorisis_facebook_pixel">eorisis_facebook_pixel.php</filename>
+		<folder>framework</folder>
+		<filename>.htaccess</filename>
+		<filename>licence.txt</filename>
+	</files>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_system_eorisis_facebook_pixel.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_system_eorisis_facebook_pixel.sys.ini</language>
+		<language tag="el-GR">el-GR/el-GR.plg_system_eorisis_facebook_pixel.ini</language>
+		<language tag="el-GR">el-GR/el-GR.plg_system_eorisis_facebook_pixel.sys.ini</language>
+	</languages>
+	<media destination="eorisis-facebook-pixel" folder="media">
+		<folder>css</folder>
+		<folder>img</folder>
+	</media>
+	<config>
+		<fields name="params" addfieldpath="/plugins/system/eorisis_facebook_pixel/framework/fields">
+			<!-- Basic -->
+			<fieldset name="basic" label="EO_PLG">
+				<field name="basic" type="basic" />
+			</fieldset>
+			<!-- Tracking -->
+			<fieldset name="tracking" label="EO_TRACKING">
+				<field name="pixel_id" label="EO_PIXEL_ID" type="num" number="whole" default="0" class="eocol-normal" help="EO_PIXEL_ID_HELP" />
+				<field name="dnt" label="EO_DNT" type="onoff" help="EO_DNT_HELP" />
+			</fieldset>
+			<!-- Advanced -->
+			<fieldset name="advanced">
+				<field name="clear_frontend_cache" label="EO_CLEAR_FRONTEND_CACHE" type="onoff" default="1" help="EO_CLEAR_FRONTEND_CACHE_HELP" />
+				<field name="warnings" label="EO_WARNINGS" type="onoff" default="1" help="EO_WARNINGS_HELP" />
+				<field name="quick_start_notice" label="EO_QUICK_START_NOTICE" type="onoff" default="1" />
+			</fieldset>
+			<!-- Updates -->
+			<fieldset name="updates" label="EO_UPDATES">
+				<field name="updates" type="updates" />
+			</fieldset>
+			<!-- Documentation -->
+			<fieldset name="doc" label="EO_DOCUMENTATION">
+				<field type="eospacer" label="EO_QUICK_START_NOTICE_HELP" />
+				<field type="eospacer" hr="true" class="eo-hr" />
+				<field type="eospacer" label="EO_PIXEL_ID_HELP" />
+				<field type="eospacer" hr="true" class="eo-hr" />
+				<field type="eospacer" label="EO_DNT_HELP" />
+				<field type="eospacer" hr="true" class="eo-hr" />
+				<field type="eospacer" label="EO_CLEAR_FRONTEND_CACHE_HELP" />
+				<field type="eospacer" hr="true" class="eo-hr" />
+				<field type="eospacer" label="EO_WARNINGS_HELP" />
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" priority="1" name="Eorisis Facebook Pixel">https://updates.eorisis.net/eorisis-facebook-pixel/extension.xml</server>
+		<server type="extension" priority="2" name="Eorisis Facebook Pixel">https://eorisis.com/updates/eorisis-facebook-pixel/extension.xml</server>
+	</updateservers>
+</extension>

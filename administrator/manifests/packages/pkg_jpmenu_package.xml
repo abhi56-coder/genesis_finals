@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extension type="package" version="4.0" method="upgrade"> 
+	 <name>JP Mega Menu</name>
+  	 <packagename>jpmenu_package</packagename>
+	 <packager>jpmenu_package</packager>
+	 <creationDate>APR 2022</creationDate>
+     <copyright>Copyright (C) 2020. All rights reserved.</copyright>
+	 <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+     <author>Claes Norin</author>
+     <authorEmail>support@joomlapro.com</authorEmail>
+     <authorUrl>http://joomlapro.com</authorUrl>
+     <version>1.11</version> 
+      <description>
+   		 <![CDATA[<html>
+			<table class="table">
+			   <tr><td><h3 style="margin-bottom:10px;">This extension is downloaded from joomlapro.com</h3><hr style="margin:10px 0 !important;">Scandinavian web agency who is professionals in Joomla®! Find out more on <a href="http://joomlapro.com/" target="_blank">joomlapro.com</a> and <a href="http://extensions.joomlapro.com/" target="_blank">extensions.joomlapro.com</a></td>
+			   </tr>
+			   <tr>
+			   <td colspan="2" style="text-align:right; padding:10px 0 0 0; border-bottom:0px none">
+			   <a href="http://joomlaproffs.se/" target="_blank"><img src="http://joomlapro.com/images/logo2.png"></a>
+			   </td>
+			   </tr>
+		   </table>
+		     ]]>
+        </description>
+	<scriptfile>install.php</scriptfile>
+	<files folder="packages">
+         <file type="component" id="com_jp_megamenu">com_jp_megamenu-1.11.zip</file>
+	     <file type="plugin" id="jp_mega_menu" group="system">jp_mega_menu-1.11.zip</file>
+		 <file type="module" id="mod_jpmenu" group="system">mod_jpmenu-1.11.zip</file>
+	</files>
+	<updateservers>
+  	      <server type="extension" name="JP Mega Menu">
+		  	<![CDATA[https://extensions.joomlapro.com/index.php?option=com_ochsubscriptions&view=updater&format=xml&element=megamenu_package]]>
+		  </server>
+      </updateservers>
+</extension>

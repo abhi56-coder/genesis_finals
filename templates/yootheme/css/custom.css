@@ -1,0 +1,20 @@
+@font-face {
+    font-family: "Genesis";
+    src: url("../fonts/GenesisSansHead-Light.woff2") format("woff2"),
+         url("../fonts/GenesisSansHead-Light.woff") format("woff");
+         url("../fonts/GenesisSansHead-Regular.woff2") format("woff2"),
+         url("../fonts/GenesisSansHead-Regular.woff") format("woff");
+         url("../fonts/GenesisSansText-Bold.woff2") format("woff2"),
+         url("../fonts/GenesisSansText-Bold.woff") format("woff");
+         url("../fonts/GenesisSansText-Medium.woff2") format("woff2"),
+         url("../fonts/GenesisSansText-Medium.woff") format("woff");
+         url("../fonts/GenesisSansText-MediumItalic.woff2") format("woff2"),
+         url("../fonts/GenesisSansText-MediumItalic.woff") format("woff");
+         url("../fonts/GenesisSansText-Regular.woff2") format("woff2"),
+         url("../fonts/GenesisSansText-Regular.woff") format("woff");
+         
+         
+         
+         
+         
+}
